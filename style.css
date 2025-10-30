@@ -1,0 +1,158 @@
+/* ========== CSS RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========== VARIABLES ========== */
+:root {
+  /* Colors */
+  --white: hsl(0, 0%, 100%);
+  --stone-100: hsl(30, 54%, 90%);
+  --stone-150: #e4ded8;
+  --stone-600: hsl(30, 10%, 34%);
+  --stone-900: hsl(24, 5%, 18%);
+  --brown-800: hsl(14, 45%, 36%);
+  --rose-800: hsl(332, 51%, 32%);
+  --rose-50: hsl(330, 100%, 98%);
+
+  /* Fonts */
+  --font-body: 'Outfit', sans-serif;
+  --font-title: 'Young Serif', serif;
+
+  /* Base font size */
+  font-size: 16px;
+}
+
+/* ========== BODY ========== */
+body {
+  background-color: var(--stone-100);
+  font-family: var(--font-body);
+  color: var(--stone-600);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+/* ========== CARD ========== */
+.card {
+  background: var(--white);
+  border-radius: 20px;
+  max-width: 740px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* ========== IMAGE ========== */
+.recipe-img {
+margin: 10px;
+ 
+  width: 96%;
+  height: auto;
+  display: block;
+  border-radius: 15px;
+}
+
+/* ========== CONTENT ========== */
+.content {
+  padding: 32px;
+}
+
+/* ========== HEADINGS ========== */
+.title {
+  font-family: var(--font-title);
+  color: var(--stone-900);
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-family: var(--font-title);
+  color: var(--brown-800);
+  margin-bottom: 12px;
+  margin-top: 30px;
+}
+
+h3 {
+  color: var(--rose-800);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* ========== TEXT ========== */
+.description {
+  margin-bottom: 24px;
+  color: var(--stone-600);
+}
+
+/* ========== PREP TIME ========== */
+.prep-time {
+  background-color: var(--rose-50);
+  border-radius: 12px;
+  padding: 16px 24px;
+  margin-bottom: 24px;
+}
+
+.prep-time ul {
+  list-style: disc;
+  margin-left: 20px;
+}
+
+.prep-time li {
+  margin-bottom: 6px;
+}
+
+/* ========== LISTS ========== */
+ul {
+  list-style: disc;
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+ol {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* ========== TABLE ========== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+table td {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--stone-150);
+}
+
+table td:last-child {
+  color: var(--brown-800);
+  font-weight: 700;
+  text-align: right;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 600px) {
+  body {
+    padding: 0;
+  }
+
+  .card {
+    border-radius: 0;
+  }
+
+  .content {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+}
